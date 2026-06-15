@@ -1,0 +1,14 @@
+{
+  "name": "biblioteca-universitaria",
+  "version": "1.0.0",
+  "description": "Proyecto didáctico: Arquitectura en Capas, Singleton y Factory",
+  "main": "src/presentation/main.ts",
+  "scripts": {
+    "start": "ts-node src/presentation/main.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}
